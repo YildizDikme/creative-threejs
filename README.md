@@ -27,10 +27,15 @@ All built with [Three.js](https://threejs.org). Nothing to install; they work on
 
 ## 01 · Koli · Claude
 
+<img src="docs/boxes-claude-crane.jpg" alt="Vinç pençesi siyah 'THREE.JS?' kolisini masanın üstünde havada taşıyor / The crane claw carrying the black 'THREE.JS?' box in mid-air above the table" width="100%">
+
 <p>
-<img src="docs/boxes-claude.jpg" alt="Masada dağınık karton koliler ve üstlerinde bir vinç pençesi / Cardboard boxes scattered on a table under a crane claw" width="49%">
-<img src="docs/boxes-claude-card.jpg" alt="Açılmış bir koliden çıkan WebGPU ve TSL bilgi kartı / A WebGPU and TSL fact card sliding out of an open box" width="49%">
+<img src="docs/boxes-claude-drop.jpg" alt="Koliler masaya yağıyor, gölgeleri yere düşüyor / Boxes raining down onto the table, shadows on the floor" width="32%">
+<img src="docs/boxes-claude-open.jpg" alt="Vinç kolinin kapaklarını açıyor, içinden kart yükseliyor / The crane opens the flaps and a card rises out of the box" width="32%">
+<img src="docs/boxes-claude-card.jpg" alt="Kameraya dönen WebGPU ve TSL bilgi kartı / The WebGPU and TSL fact card turned towards the camera" width="32%">
 </p>
+
+<sub>Koliler yağar → vinç birini kapar → kapaklar açılır → kart çıkar. / Boxes fall → the crane grabs one → the flaps open → a card slides out.</sub>
 
 **TR:** Menü yok, koliler var. Her karton koli bir bölüm: tıkla, vinç gelip koliyi kapsın, kameraya çevirsin, kapaklar açılsın ve içinden kart çıksın. Kolileri sürükle, fırlat, birbirine çarptır; her çarpışmanın sesi kolinin boyuna göre değişir. Portfolyo kolilerinin yanında Three.js'i anlatan bilgi kolileri var: "Three.js fizik bilmez", "Gölgenin bedeli", "WebGPU ve TSL" gibi.
 
