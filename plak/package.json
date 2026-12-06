@@ -1,0 +1,18 @@
+{
+  "name": "plak",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Groove — a record you can hold. Three.js turntable with a real groove.",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "vite": "^6.2.0"
+  }
+}
