@@ -1,0 +1,20 @@
+export const FIYAT_AYARLARI = {
+  etiket: 'örnek fiyatlar',
+  paraBirimi: 'TRY',
+  kdvOrani: 0.20,
+  fireOrani: 0.08,
+  baskiM2: 9.5,
+  urunler: {
+    mailer: { m2Fiyat: 34, kurulum: 2400, temelGun: 7 },
+    carton: { m2Fiyat: 26, kurulum: 1900, temelGun: 6 },
+    koli:   { m2Fiyat: 22, kurulum: 2900, temelGun: 8 },
+    bag:    { m2Fiyat: 18, kurulum: 2600, temelGun: 9, adetEk: 1.9 },
+    cup:    { m2Fiyat: 31, kurulum: 3200, temelGun: 10, adetEk: 0.22 },
+    pizza:  { m2Fiyat: 24, kurulum: 2100, temelGun: 6 },
+  },
+  malzemeCarpani: { kraft: 0.92, mat: 1.0, lak: 1.18, yaldiz: 1.55, soft: 1.38 },
+  malzemeEkGun:   { kraft: 0, mat: 0, lak: 1, yaldiz: 3, soft: 2 },
+  adetIndirimi: [[1, 1.0], [300, 0.86], [1000, 0.72], [3000, 0.62], [5000, 0.56], [10000, 0.5]],
+  adetEkGun: [[1, 0], [1000, 1], [5000, 3], [10000, 5]],
+  hazirAdetler: [100, 500, 1000, 5000],
+};

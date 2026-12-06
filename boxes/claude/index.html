@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#e9e3d8" />
+    <meta name="description" content="Kolilerle dolu bir Three.js portfolyosu. Sürükle, fırlat, aç. · A Three.js portfolio full of boxes." />
+    <title>Portfolyo</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath d='M8 20 32 8l24 12v26L32 58 8 46z' fill='%23c49a6c'/%3E%3Cpath d='M8 20l24 12 24-12M32 32v26' stroke='%231b1813' stroke-width='3' fill='none'/%3E%3C/svg%3E" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Caveat+Brush&family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..500&family=IBM+Plex+Mono:wght@400;500;600&display=swap"
+    />
+    <style>
+      html,body{margin:0;height:100%;overflow:hidden;background:#1b1813}
+      #loader{position:fixed;inset:0;z-index:50;background:#1b1813;color:#f4efe6}
+      #loader>*{opacity:0}
+    </style>
+  </head>
+  <body>
+    <div id="app">
+      <canvas id="scene" aria-label="Sürüklenebilir karton kutular. Her kutu bir bölüm."></canvas>
+
+      <header class="hud hud-top">
+        <div class="brand">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <div>
+            <p class="brand-name" data-site="ad"></p>
+            <p class="brand-role" data-site="unvan"></p>
+          </div>
+        </div>
+        <div class="hud-right">
+          <p class="clock"><span data-site="sehir"></span><time id="clock"></time></p>
+          <button id="sound" class="sound" type="button" aria-pressed="true">
+            <span class="bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+            <span class="lbl">Ses açık · On</span>
+          </button>
+        </div>
+      </header>
+
+      <footer class="hud hud-bottom">
+        <p class="hint"><span class="hint-icon" aria-hidden="true"></span><span id="hint"></span></p>
+        <p class="status" aria-live="polite"><span id="status"></span></p>
+      </footer>
+
+      <nav id="srnav" class="sr-only" aria-label="Bölümler"></nav>
+
+      <div id="cursor" aria-hidden="true">
+        <div class="c-ring"></div>
+        <div class="c-dot"></div>
+        <div class="c-label"></div>
+      </div>
+
+      <div id="loader">
+        <div class="ld-top">
+          <span>Portfolyo · <span lang="en">Portfolio</span></span>
+          <span><span id="count">12</span> koli · <span lang="en">boxes</span></span>
+        </div>
+        <div class="ld-center">
+          <p class="ld-kicker">Koliler çiziliyor · <span lang="en">Drawing boxes</span></p>
+          <p class="ld-num"><span id="ld-num">000</span><sup>%</sup></p>
+          <div class="ld-line"><i></i></div>
+          <div class="ld-enter">
+            <button id="enter-sound" type="button" class="btn-primary">
+              <span>Sesle gir · <span lang="en">Sound on</span></span><span class="btn-arrow" aria-hidden="true">↘</span>
+            </button>
+            <button id="enter-mute" type="button" class="btn-ghost">Sessiz · <span lang="en">Mute</span></button>
+          </div>
+        </div>
+        <div class="ld-bottom">
+          <span>Sürükle, fırlat, aç · <span lang="en">Drag, throw, open</span></span>
+          <span lang="en">Three.js · cannon-es · Web Audio</span>
+        </div>
+      </div>
+
+      <div class="grain" aria-hidden="true"></div>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
