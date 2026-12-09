@@ -10,6 +10,8 @@ All built with [Three.js](https://threejs.org). Nothing to install; they work on
 
 ### [▶ Canlı demo / Live demo](https://yildizdikme.github.io/creative-threejs/)
 
+**[▶ Videoda anlattım / Walkthrough video (Turkish)](https://youtu.be/ockouo_XtNM)**
+
 <img src="docs/vinyl-groove.jpg" alt="Plak iğnesi, şarkının şeklini taşıyan oluğun içinde, 75 kat yakın / The stylus riding a groove shaped by the song, 75× close-up" width="100%">
 
 <sub>Plağın oluğu, 75 kat yakından. Oluğun kıvrımları şarkının ta kendisi. / The record's groove at 75×. The wiggles are the song itself.</sub>
