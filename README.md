@@ -137,4 +137,5 @@ Every push to `main` builds all four and publishes them to GitHub Pages.
 
 ## Lisans / License
 
-Three.js ve cannon-es MIT lisanslıdır. / Three.js and cannon-es are MIT licensed.
+Kod [MIT lisansı](LICENSE) ile açık. Yazı tipleri ve ses dosyaları kendi lisanslarıyla gelir. Three.js ve cannon-es de MIT lisanslıdır.<br>
+The code is released under the [MIT License](LICENSE). Fonts and audio files keep their own licenses. Three.js and cannon-es are MIT licensed too.
